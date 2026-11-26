@@ -1,0 +1,26 @@
+[
+  { "id": "PRD01", "name": "Cà phê Đen đá", "categoryId": "CAT01", "price": 25000, "status": "Available", "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=300" },
+  { "id": "PRD02", "name": "Bạc xỉu", "categoryId": "CAT01", "price": 32000, "status": "Available", "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=300" },
+  { "id": "PRD03", "name": "Cappuccino", "categoryId": "CAT01", "price": 45000, "status": "Available", "image": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=300" },
+  { "id": "PRD04", "name": "Latte Nóng", "categoryId": "CAT01", "price": 45000, "status": "Available", "image": "https://images.unsplash.com/photo-1541167760496-1628856ab772?w=300" },
+  { "id": "PRD05", "name": "Americano đá", "categoryId": "CAT01", "price": 35000, "status": "Available", "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=300" },
+  { "id": "PRD06", "name": "Cà phê Muối", "categoryId": "CAT01", "price": 36000, "status": "Available", "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=300" },
+
+  { "id": "PRD07", "name": "Trà sữa Trân châu đường đen", "categoryId": "CAT02", "price": 42000, "status": "Available", "image": "https://images.unsplash.com/photo-1558857563-b371033873b8?w=300" },
+  { "id": "PRD08", "name": "Trà sữa Matcha Kem cheese", "categoryId": "CAT02", "price": 46000, "status": "Available", "image": "https://images.unsplash.com/photo-1515823064-d6e0c04616a7?w=300" },
+  { "id": "PRD09", "name": "Trà sữa Ô long Rang", "categoryId": "CAT02", "price": 40000, "status": "Available", "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=300" },
+  { "id": "PRD10", "name": "Hồng trà sữa Trân châu trắng", "categoryId": "CAT02", "price": 38000, "status": "Available", "image": "https://images.unsplash.com/photo-1525385133512-2f3bdd039054?w=300" },
+
+  { "id": "PRD11", "name": "Trà đào cam sả", "categoryId": "CAT03", "price": 38000, "status": "Available", "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=300" },
+  { "id": "PRD12", "name": "Trà vải hạt chia", "categoryId": "CAT03", "price": 39000, "status": "Available", "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=300" },
+  { "id": "PRD13", "name": "Trà xoài chanh dây", "categoryId": "CAT03", "price": 40000, "status": "Available", "image": "https://images.unsplash.com/photo-1544145945-f90425340c7e?w=300" },
+  { "id": "PRD14", "name": "Trà hibiscus dâu tây", "categoryId": "CAT03", "price": 41000, "status": "Available", "image": "https://images.unsplash.com/photo-1499638673689-79a0b5115d87?w=300" },
+
+  { "id": "PRD15", "name": "Nước ép Cam tươi", "categoryId": "CAT04", "price": 35000, "status": "Available", "image": "https://images.unsplash.com/photo-1613478223719-2ab802602423?w=300" },
+  { "id": "PRD16", "name": "Nước ép Dứa bạc hà", "categoryId": "CAT04", "price": 36000, "status": "Available", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqcG4UCXVUXISo1MbzGP73wfFz_7pqiiCY2hgbs2ybZA&s=10" },
+  { "id": "PRD17", "name": "Nước ép Dưa hấu", "categoryId": "CAT04", "price": 32000, "status": "Available", "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=300" },
+
+  { "id": "PRD18", "name": "Bánh Tiramisu", "categoryId": "CAT05", "price": 40000, "status": "Available", "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=300" },
+  { "id": "PRD19", "name": "Bánh Cheesecake Chanh leo", "categoryId": "CAT05", "price": 42000, "status": "Available", "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=300" },
+  { "id": "PRD20", "name": "Croissant Bơ tỏi", "categoryId": "CAT05", "price": 28000, "status": "Hidden", "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=300" }
+]

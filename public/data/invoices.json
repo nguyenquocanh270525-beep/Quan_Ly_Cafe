@@ -1,0 +1,83 @@
+[
+  {
+    "id": "INV-20261119-01",
+    "orderId": "ORD-20261119-01",
+    "tableName": "Bàn 01",
+    "cashierName": "Lê Thu Ngân",
+    "paymentMethod": "Tiền mặt",
+    "paidAt": "2026-11-19 09:10:00",
+    "totalAmount": 71000,
+    "items": [
+      { "productId": "PRD01", "productName": "Cà phê Đen đá", "price": 25000, "quantity": 1 },
+      { "productId": "PRD08", "productName": "Trà sữa Matcha Kem cheese", "price": 46000, "quantity": 1 }
+    ]
+  },
+  {
+    "id": "INV-20261120-02",
+    "orderId": "ORD-20261120-02",
+    "tableName": "Bàn 03",
+    "cashierName": "Lê Thu Ngân",
+    "paymentMethod": "Chuyển khoản",
+    "paidAt": "2026-11-20 09:55:00",
+    "totalAmount": 101000,
+    "items": [
+      { "productId": "PRD01", "productName": "Cà phê Đen đá", "price": 25000, "quantity": 1 },
+      { "productId": "PRD11", "productName": "Trà đào cam sả", "price": 38000, "quantity": 2 }
+    ]
+  },
+  {
+    "id": "INV-20261121-03",
+    "orderId": "ORD-20261121-03",
+    "tableName": "Bàn 04",
+    "cashierName": "Lê Thu Ngân",
+    "paymentMethod": "Tiền mặt",
+    "paidAt": "2026-11-21 16:05:00",
+    "totalAmount": 124000,
+    "items": [
+      { "productId": "PRD07", "productName": "Trà sữa Trân châu đường đen", "price": 42000, "quantity": 2 },
+      { "productId": "PRD18", "productName": "Bánh Tiramisu", "price": 40000, "quantity": 1 }
+    ]
+  },
+  {
+    "id": "INV-20261122-04",
+    "orderId": "ORD-20261122-04",
+    "tableName": "Bàn 06",
+    "cashierName": "Lê Thu Ngân",
+    "paymentMethod": "Chuyển khoản",
+    "paidAt": "2026-11-22 15:15:00",
+    "totalAmount": 113000,
+    "items": [
+      { "productId": "PRD06", "productName": "Cà phê Muối", "price": 36000, "quantity": 1 },
+      { "productId": "PRD15", "productName": "Nước ép Cam tươi", "price": 35000, "quantity": 1 },
+      { "productId": "PRD19", "productName": "Bánh Cheesecake Chanh leo", "price": 42000, "quantity": 1 }
+    ]
+  },
+  {
+    "id": "INV-20261123-05",
+    "orderId": "ORD-20261123-05",
+    "tableName": "Bàn 08",
+    "cashierName": "Lê Thu Ngân",
+    "paymentMethod": "Tiền mặt",
+    "paidAt": "2026-11-23 11:00:00",
+    "totalAmount": 116000,
+    "items": [
+      { "productId": "PRD02", "productName": "Bạc xỉu", "price": 32000, "quantity": 1 },
+      { "productId": "PRD03", "productName": "Cappuccino", "price": 45000, "quantity": 1 },
+      { "productId": "PRD12", "productName": "Trà vải hạt chia", "price": 39000, "quantity": 1 }
+    ]
+  },
+  {
+    "id": "INV-20261124-06",
+    "orderId": "ORD-20261124-06",
+    "tableName": "Bàn 09",
+    "cashierName": "Lê Thu Ngân",
+    "paymentMethod": "Chuyển khoản",
+    "paidAt": "2026-11-24 17:20:00",
+    "totalAmount": 154000,
+    "items": [
+      { "productId": "PRD07", "productName": "Trà sữa Trân châu đường đen", "price": 42000, "quantity": 2 },
+      { "productId": "PRD11", "productName": "Trà đào cam sả", "price": 38000, "quantity": 1 },
+      { "productId": "PRD17", "productName": "Nước ép Dưa hấu", "price": 32000, "quantity": 1 }
+    ]
+  }
+]

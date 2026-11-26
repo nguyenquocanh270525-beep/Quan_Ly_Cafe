@@ -1,0 +1,7 @@
+[
+  { "id": "CAT01", "name": "Cà phê", "description": "Cà phê phin truyền thống và cà phê máy Espresso" },
+  { "id": "CAT02", "name": "Trà sữa", "description": "Trà sữa trân châu và các dòng macchiato" },
+  { "id": "CAT03", "name": "Trà trái cây", "description": "Trà giải nhiệt kết hợp trái cây tươi" },
+  { "id": "CAT04", "name": "Nước ép", "description": "Nước ép nguyên chất tốt cho sức khỏe" },
+  { "id": "CAT05", "name": "Bánh ngọt", "description": "Bánh lạnh và bánh nướng dùng kèm đồ uống" }
+]

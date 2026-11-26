@@ -1,0 +1,118 @@
+[
+  {
+    "id": "ORD-20261119-01",
+    "tableId": "TBL01",
+    "tableName": "Bàn 01",
+    "staffName": "Trần Phục Vụ",
+    "createdAt": "2026-11-19 08:40:00",
+    "status": "Paid",
+    "note": "",
+    "totalAmount": 72000,
+    "items": [
+      { "productId": "PRD01", "productName": "Cà phê Đen đá", "price": 25000, "quantity": 1 },
+      { "productId": "PRD08", "productName": "Trà sữa Matcha Kem cheese", "price": 46000, "quantity": 1 }
+    ]
+  },
+  {
+    "id": "ORD-20261120-02",
+    "tableId": "TBL03",
+    "tableName": "Bàn 03",
+    "staffName": "Trần Phục Vụ",
+    "createdAt": "2026-11-20 09:15:00",
+    "status": "Paid",
+    "note": "Ít đá",
+    "totalAmount": 101000,
+    "items": [
+      { "productId": "PRD01", "productName": "Cà phê Đen đá", "price": 25000, "quantity": 1 },
+      { "productId": "PRD11", "productName": "Trà đào cam sả", "price": 38000, "quantity": 2 }
+    ]
+  },
+  {
+    "id": "ORD-20261121-03",
+    "tableId": "TBL04",
+    "tableName": "Bàn 04",
+    "staffName": "Đỗ Minh Anh",
+    "createdAt": "2026-11-21 15:20:00",
+    "status": "Paid",
+    "note": "Bánh để riêng",
+    "totalAmount": 124000,
+    "items": [
+      { "productId": "PRD07", "productName": "Trà sữa Trân châu đường đen", "price": 42000, "quantity": 2 },
+      { "productId": "PRD18", "productName": "Bánh Tiramisu", "price": 40000, "quantity": 1 }
+    ]
+  },
+  {
+    "id": "ORD-20261122-04",
+    "tableId": "TBL06",
+    "tableName": "Bàn 06",
+    "staffName": "Đỗ Minh Anh",
+    "createdAt": "2026-11-22 14:30:00",
+    "status": "Paid",
+    "note": "",
+    "totalAmount": 117000,
+    "items": [
+      { "productId": "PRD06", "productName": "Cà phê Muối", "price": 36000, "quantity": 1 },
+      { "productId": "PRD15", "productName": "Nước ép Cam tươi", "price": 35000, "quantity": 1 },
+      { "productId": "PRD19", "productName": "Bánh Cheesecake Chanh leo", "price": 42000, "quantity": 1 }
+    ]
+  },
+  {
+    "id": "ORD-20261123-05",
+    "tableId": "TBL08",
+    "tableName": "Bàn 08",
+    "staffName": "Trần Phục Vụ",
+    "createdAt": "2026-11-23 10:05:00",
+    "status": "Paid",
+    "note": "Ít ngọt",
+    "totalAmount": 123000,
+    "items": [
+      { "productId": "PRD02", "productName": "Bạc xỉu", "price": 32000, "quantity": 1 },
+      { "productId": "PRD03", "productName": "Cappuccino", "price": 45000, "quantity": 1 },
+      { "productId": "PRD12", "productName": "Trà vải hạt chia", "price": 39000, "quantity": 1 }
+    ]
+  },
+  {
+    "id": "ORD-20261124-06",
+    "tableId": "TBL09",
+    "tableName": "Bàn 09",
+    "staffName": "Đỗ Minh Anh",
+    "createdAt": "2026-11-24 16:40:00",
+    "status": "Paid",
+    "note": "",
+    "totalAmount": 152000,
+    "items": [
+      { "productId": "PRD07", "productName": "Trà sữa Trân châu đường đen", "price": 42000, "quantity": 2 },
+      { "productId": "PRD11", "productName": "Trà đào cam sả", "price": 38000, "quantity": 1 },
+      { "productId": "PRD17", "productName": "Nước ép Dưa hấu", "price": 32000, "quantity": 1 }
+    ]
+  },
+  {
+    "id": "ORD-20261124-07",
+    "tableId": "TBL02",
+    "tableName": "Bàn 02",
+    "staffName": "Trần Phục Vụ",
+    "createdAt": "2026-11-24 19:50:00",
+    "status": "Pending",
+    "note": "Latte nóng vừa uống",
+    "totalAmount": 86000,
+    "items": [
+      { "productId": "PRD04", "productName": "Latte Nóng", "price": 45000, "quantity": 1 },
+      { "productId": "PRD14", "productName": "Trà hibiscus dâu tây", "price": 41000, "quantity": 1 }
+    ]
+  },
+  {
+    "id": "ORD-20261124-08",
+    "tableId": "TBL07",
+    "tableName": "Bàn 07",
+    "staffName": "Đỗ Minh Anh",
+    "createdAt": "2026-11-24 20:15:00",
+    "status": "Pending",
+    "note": "Thêm trân châu",
+    "totalAmount": 115000,
+    "items": [
+      { "productId": "PRD08", "productName": "Trà sữa Matcha Kem cheese", "price": 46000, "quantity": 1 },
+      { "productId": "PRD13", "productName": "Trà xoài chanh dây", "price": 40000, "quantity": 1 },
+      { "productId": "PRD16", "productName": "Nước ép Dứa bạc hà", "price": 36000, "quantity": 1 }
+    ]
+  }
+]

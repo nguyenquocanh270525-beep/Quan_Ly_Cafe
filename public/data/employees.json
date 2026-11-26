@@ -1,0 +1,9 @@
+[
+  { "id": "EMP01", "code": "NV001", "fullName": "Nguyễn Quản Lý", "phone": "0901234567", "position": "Quản lý cửa hàng", "shift": "Full-time", "status": "Active" },
+  { "id": "EMP02", "code": "NV002", "fullName": "Trần Phục Vụ", "phone": "0912345678", "position": "Nhân viên phục vụ", "shift": "Ca sáng (7h-15h)", "status": "Active" },
+  { "id": "EMP03", "code": "NV003", "fullName": "Lê Thu Ngân", "phone": "0923456789", "position": "Thu ngân", "shift": "Ca chiều (14h-22h)", "status": "Active" },
+  { "id": "EMP04", "code": "NV004", "fullName": "Phạm Pha Chế", "phone": "0934567890", "position": "Barista", "shift": "Ca sáng (7h-15h)", "status": "Active" },
+  { "id": "EMP05", "code": "NV005", "fullName": "Đỗ Minh Anh", "phone": "0945678901", "position": "Nhân viên phục vụ", "shift": "Ca chiều (14h-22h)", "status": "Active" },
+  { "id": "EMP06", "code": "NV006", "fullName": "Hoàng Gia Huy", "phone": "0956789012", "position": "Barista", "shift": "Ca chiều (14h-22h)", "status": "Active" },
+  { "id": "EMP07", "code": "NV007", "fullName": "Vũ Khánh Linh", "phone": "0967890123", "position": "Thu ngân", "shift": "Ca sáng (7h-15h)", "status": "Inactive" }
+]

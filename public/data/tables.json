@@ -1,0 +1,12 @@
+[
+  { "id": "TBL01", "name": "Bàn 01", "area": "Tầng 1", "capacity": 2, "status": "Available" },
+  { "id": "TBL02", "name": "Bàn 02", "area": "Tầng 1", "capacity": 4, "status": "Occupied" },
+  { "id": "TBL03", "name": "Bàn 03", "area": "Tầng 1", "capacity": 4, "status": "Available" },
+  { "id": "TBL04", "name": "Bàn 04", "area": "Tầng 1", "capacity": 2, "status": "Available" },
+  { "id": "TBL05", "name": "Bàn 05", "area": "Tầng 2", "capacity": 6, "status": "Cleaning" },
+  { "id": "TBL06", "name": "Bàn 06", "area": "Tầng 2", "capacity": 4, "status": "Available" },
+  { "id": "TBL07", "name": "Bàn 07", "area": "Tầng 2", "capacity": 2, "status": "Occupied" },
+  { "id": "TBL08", "name": "Bàn 08", "area": "Sân vườn", "capacity": 4, "status": "Available" },
+  { "id": "TBL09", "name": "Bàn 09", "area": "Sân vườn", "capacity": 6, "status": "Available" },
+  { "id": "TBL10", "name": "Bàn 10", "area": "Sân vườn", "capacity": 4, "status": "Inactive" }
+]

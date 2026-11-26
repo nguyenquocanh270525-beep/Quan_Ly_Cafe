@@ -1,0 +1,5 @@
+[
+  { "id": "USR01", "username": "admin", "password": "123", "role": "Admin", "employeeId": "EMP01", "fullName": "Nguyễn Quản Lý" },
+  { "id": "USR02", "username": "staff", "password": "123", "role": "Staff", "employeeId": "EMP02", "fullName": "Trần Phục Vụ" },
+  { "id": "USR03", "username": "cashier", "password": "123", "role": "Cashier", "employeeId": "EMP03", "fullName": "Lê Thu Ngân" }
+]
